@@ -17,7 +17,8 @@ export const NAV_LABELS: Record<string, Record<string, string>> = {
     "creators": "Créateurs",
     "thanks": "Remerciements",
     "forum": "Forum",
-    "legal": "Les marques et personnages cités ou représentés appartiennent à leurs propriétaires respectifs."
+    "legal": "Les marques et personnages cités ou représentés appartiennent à leurs propriétaires respectifs.",
+    "addon": "Add-on"
   },
   "en": {
     "home": "Home",
@@ -30,7 +31,8 @@ export const NAV_LABELS: Record<string, Record<string, string>> = {
     "creators": "Creators",
     "thanks": "Thanks",
     "forum": "Forum",
-    "legal": "Trademarks and characters mentioned or shown belong to their respective owners."
+    "legal": "Trademarks and characters mentioned or shown belong to their respective owners.",
+    "addon": "Add-on"
   },
   "es": {
     "home": "Inicio",
@@ -43,7 +45,8 @@ export const NAV_LABELS: Record<string, Record<string, string>> = {
     "creators": "Creadores",
     "thanks": "Agradecimientos",
     "forum": "Foro",
-    "legal": "Las marcas y los personajes mencionados o representados pertenecen a sus respectivos propietarios."
+    "legal": "Las marcas y los personajes mencionados o representados pertenecen a sus respectivos propietarios.",
+    "addon": "Add-on"
   },
   "pt": {
     "home": "Início",
@@ -56,7 +59,8 @@ export const NAV_LABELS: Record<string, Record<string, string>> = {
     "creators": "Criadores",
     "thanks": "Agradecimentos",
     "forum": "Fórum",
-    "legal": "As marcas e os personagens citados ou representados pertencem aos seus respectivos proprietários."
+    "legal": "As marcas e os personagens citados ou representados pertencem aos seus respectivos proprietários.",
+    "addon": "Add-on"
   }
 };
 
@@ -100,6 +104,7 @@ export default function SiteHeader({ minimal = false }: { minimal?: boolean }): 
                 <div className="ddn-menu">
                   <a href="https://hyperbatmedia.github.io/#tutos">{NL.tutos}</a>
                   <a href="https://hyperbatmedia.github.io/#outils">{NL.tools}</a>
+                  <a href="https://hyperbatmedia.github.io/#addon">{NL.addon}</a>
                   <a href="https://hyperbatmedia.github.io/#bob">{NL.bob}</a>
                 </div>
               </div>

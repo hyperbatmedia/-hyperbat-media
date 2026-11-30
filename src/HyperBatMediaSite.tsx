@@ -779,6 +779,7 @@ export default function HyperBatMediaSite(): JSX.Element {
                 <div className="ddn-menu">
                   <a href="https://hyperbatmedia.github.io/#tutos">{NL.tutos}</a>
                   <a href="https://hyperbatmedia.github.io/#outils">{NL.tools}</a>
+                  <a href="https://hyperbatmedia.github.io/#addon">{NL.addon}</a>
                   <a href="https://hyperbatmedia.github.io/#bob">{NL.bob}</a>
                 </div>
               </div>
