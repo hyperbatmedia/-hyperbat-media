@@ -30,7 +30,7 @@ import type { AgentInfo } from './agent/hyperbatAgent';
 import logoNav from './assets/logo-nav.webp';
 import LanguageSwitch from './components/LanguageSwitch/LanguageSwitch';
 
-import { NAV_LABELS } from './components/SiteHeader/SiteHeader';
+import { NAV_LABELS } from './components/SiteHeader/navLabels';
 import logoVitrine from './assets/logo-vitrine.webp';
 import {
   isKioskNavigablePill,
