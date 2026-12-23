@@ -1,8 +1,7 @@
 {
   "isLocked": false,
   "adminName": "Christophe",
-  "pushedAt": 1798066503559,
-  "cooldownUntil": 1798066683559,
-  "isPushCooldown": true,
-  "cooldownSeconds": 180
+  "lockedAt": 1798067460882,
+  "cooldownUntil": 1798067520882,
+  "isPushCooldown": false
 }
