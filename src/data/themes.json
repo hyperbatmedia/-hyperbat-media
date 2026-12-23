@@ -52926,17 +52926,6 @@
     "date": "2026-11-23"
   },
   {
-    "id": 125221,
-    "name": "Star Fox",
-    "creator": "Christophe",
-    "system": "collectionspersonnalises",
-    "category": "game-themes",
-    "imageUrl": "",
-    "downloadUrl": "https://drive.google.com/file/d/1ldNqxRbTotYmUghf1YSVs-Q8Qlmk4ieh/view?usp=sharing",
-    "size": "7.7 MB",
-    "date": "2026-11-19"
-  },
-  {
     "id": 125222,
     "name": "Yogi Bear",
     "creator": "Christophe",
@@ -53382,7 +53371,7 @@
     "creator": "Roni",
     "system": "segaclassics",
     "category": "game-themes",
-    "imageUrl": "",
+    "imageUrl": "https://drive.google.com/file/d/1a5zznZxKfdEqgFahFqYmy9EXyX_Vhd_e/view?usp=drive_link",
     "downloadUrl": "https://drive.google.com/file/d/1yE8gXBpv7M-vZUAQwCQ5-iuW7WqM6H7P/view?usp=sharing",
     "size": "1.9 MB",
     "date": "2026-12-09"
@@ -53547,7 +53536,7 @@
     "creator": "Roni",
     "system": "capcom68000",
     "category": "system-themes",
-    "imageUrl": "",
+    "imageUrl": "https://drive.google.com/file/d/1XkE6ox9GCnUXJDZmel-mXAsHurO18Yhc/view?usp=drive_link",
     "downloadUrl": "https://drive.google.com/file/d/1qSbieEph8K8tb6zxj65mDUUSSC3uCLzz/view?usp=sharing",
     "size": "2.9 MB",
     "date": "2026-11-26"
@@ -53745,7 +53734,7 @@
     "creator": "Roni",
     "system": "mame",
     "category": "game-themes",
-    "imageUrl": "",
+    "imageUrl": "https://drive.google.com/file/d/16cpbXZ34uVaMvVOZjuK9dOMLQNjvg7ua/view?usp=drive_link",
     "downloadUrl": "https://drive.google.com/file/d/1iU2vH1C7T1BnwcnRgYvzUP-jAPOdIB1f/view?usp=sharing",
     "size": "1.9 MB",
     "date": "2026-12-09"
@@ -53899,7 +53888,7 @@
     "creator": "Roni",
     "system": "mame",
     "category": "game-themes",
-    "imageUrl": "",
+    "imageUrl": "https://drive.google.com/file/d/1OW0YdGavwBE3f9Ytvs-pncbJJyd825SJ/view?usp=drive_link",
     "downloadUrl": "https://drive.google.com/file/d/15uQGfz59qqDCwnDavBtOxmBdAzORL-GL/view?usp=sharing",
     "size": "2.5 MB",
     "date": "2026-12-03"
@@ -54306,7 +54295,7 @@
     "creator": "Roni",
     "system": "sammy",
     "category": "game-themes",
-    "imageUrl": "",
+    "imageUrl": "https://drive.google.com/file/d/1IRuZk4J3jglx-0L4M90h7DvAzSnX8-KK/view?usp=drive_link",
     "downloadUrl": "https://drive.google.com/file/d/1bd6JQpCseFPxqaDUY3GTW74GPJtFSIj5/view?usp=sharing",
     "size": "2.5 MB",
     "date": "2026-12-03"
@@ -55421,5 +55410,38 @@
     "downloadUrl": "https://drive.google.com/file/d/1zpityWgmqPSl54rTWPvDt0RXSOt0LgxC/view?usp=sharing",
     "size": "2.8 MB",
     "date": "2026-12-17"
+  },
+  {
+    "id": 125448,
+    "name": "amigacdtv_alt",
+    "creator": "Huhe-8554",
+    "system": "amigacdtv",
+    "category": "default-themes",
+    "imageUrl": "https://drive.google.com/file/d/1f7RMrUiyiF73c3xxYMb8XpHvg65VVxL-/view?usp=sharing",
+    "downloadUrl": "https://drive.google.com/file/d/1_Llmg6HabkbK97pPjuOpY8lpV5NJ8y16/view?usp=sharing",
+    "size": "4.1 Mo",
+    "date": "2026-12-23"
+  },
+  {
+    "id": 125449,
+    "name": "Xevious - The Avenger",
+    "creator": "Huhe-8554",
+    "system": "nes",
+    "category": "game-themes",
+    "imageUrl": "https://drive.google.com/file/d/1HVZAoYJBrq10iSrD1ENAKTo1BCpvaGim/view?usp=sharing",
+    "downloadUrl": "https://drive.google.com/file/d/1uMP3Ty7oJkY2PbI_ARl95lFQ02OhzK8S/view?usp=sharing",
+    "size": "4.1 Mo",
+    "date": "2026-12-23"
+  },
+  {
+    "id": 125450,
+    "name": "Adventures of Lolo 2",
+    "creator": "Huhe-8554",
+    "system": "nes",
+    "category": "game-themes",
+    "imageUrl": "https://drive.google.com/file/d/10XS_ptCcl7MFJ3BVBef-wh1mbh8ON9xT/view?usp=sharing",
+    "downloadUrl": "https://drive.google.com/file/d/1d27Alp2rwcQYwABjdVJOySZMh_icFvp0/view?usp=sharing",
+    "size": "4.4 Mo",
+    "date": "2026-12-23"
   }
 ]
