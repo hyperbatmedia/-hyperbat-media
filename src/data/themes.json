@@ -55443,5 +55443,27 @@
     "downloadUrl": "https://drive.google.com/file/d/1d27Alp2rwcQYwABjdVJOySZMh_icFvp0/view?usp=sharing",
     "size": "4.4 Mo",
     "date": "2026-12-23"
+  },
+  {
+    "id": 125451,
+    "name": "Dragon Spirit - The New Legend (USA)",
+    "creator": "Huhe-8554",
+    "system": "nes",
+    "category": "game-themes",
+    "imageUrl": "https://drive.google.com/file/d/1a7_LoOM-mvIOJBwCewPihdsIcOMaXgV6/view?usp=sharing",
+    "downloadUrl": "https://drive.google.com/file/d/1bn783-5rn13pEiGURpTbex3Fb975HFX6/view?usp=sharing",
+    "size": "5.2 Mo",
+    "date": "2026-12-23"
+  },
+  {
+    "id": 125452,
+    "name": "_default",
+    "creator": "Akeshi",
+    "system": "wiiu",
+    "category": "default-themes",
+    "imageUrl": "https://drive.google.com/file/d/1Bv0HW05XojNO9LWbpgA5e-2UD09_rd-8/view?usp=sharing",
+    "downloadUrl": "https://drive.google.com/file/d/170GurTpAg6C5d7n1yFMdBR1jdAGIts9g/view?usp=sharing",
+    "size": "2.8 Mo",
+    "date": "2026-12-23"
   }
 ]
