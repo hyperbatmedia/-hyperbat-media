@@ -222,6 +222,8 @@ export default function RecapThemesPanel({ themes, onClose, isDarkMode }: RecapT
             </button>
             <button
               onClick={onClose}
+              aria-label={tr('tl.close')}
+              title={tr('tl.close')}
               className="p-2 rounded-lg transition hover:brightness-110"
               style={{ backgroundColor: cardBg, border: `2px solid ${borderColor}`, color: textSecondary }}>
               <X className="w-5 h-5" />

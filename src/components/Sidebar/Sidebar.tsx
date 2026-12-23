@@ -2,11 +2,11 @@ import React, { useMemo, useRef, useEffect, useState, useCallback } from 'react'
 import { useLang } from '../../i18n';
 import { Search, ChevronDown, X, Star, BookOpen } from 'lucide-react';
 import { SystemRow } from '../../types';
-import { getSystemColors } from './sidebar.colors';
 import {
   TOP_BUTTON_IDS,
   SIDEBAR_INLINE_STYLES,
   SIDEBAR_COLORS,
+  SYSTEM_ACCENT,
 } from './sidebar.constants';
 
 import arcadeImg from '../../assets/icons/arcade.png';
@@ -63,14 +63,14 @@ const SECTION_ICONS: Record<string, SectionIconDef> = {
   magazines:   { type: 'svg',   component: <BookOpen className="w-6 h-6" style={{ stroke: '#00A3FF', fill: 'none' }} /> },
 };
 
-const SectionIcon: React.FC<{ section: string; size?: number; imgSize?: number; isDarkMode?: boolean }> = ({ section, size = 24, imgSize, isDarkMode = true }) => {
+const SectionIcon: React.FC<{ section: string; size?: number; imgSize?: number; isDarkMode?: boolean }> = ({ section, size = 24, imgSize }) => {
   const icon = SECTION_ICONS[section];
   if (!icon) return null;
   const pngSize = imgSize ?? size;
   if (icon.type === 'img') {
     return (
       <img src={icon.src} alt={section}
-        style={{ width: pngSize, height: pngSize, minWidth: pngSize, minHeight: pngSize, objectFit: 'contain', mixBlendMode: isDarkMode ? 'screen' : 'normal', flexShrink: 0 }} />
+        style={{ width: pngSize, height: pngSize, minWidth: pngSize, minHeight: pngSize, objectFit: 'contain', filter: 'drop-shadow(0 0 2px rgba(255,255,255,0.35))', flexShrink: 0 }} />
     );
   }
   if (icon.type === 'emoji') {
@@ -267,7 +267,9 @@ const Sidebar: React.FC<SidebarProps> = ({
         aria-expanded={isExpanded}
       >
         <h4 className="font-semibold text-xs uppercase tracking-[0.12em] flex items-center gap-2 min-w-0 flex-1" style={{ color: '#9db0d0' }}>
-          <SectionIcon section={sectionKey} size={22} isDarkMode={isDarkMode} />
+          <span className="inline-flex items-center justify-center flex-shrink-0" style={{ width: 34, height: 34 }}>
+            <SectionIcon section={sectionKey} size={22} imgSize={34} isDarkMode={isDarkMode} />
+          </span>
           <span className="truncate">{label}</span>
           {sectionCount > 0 && (
             <span className="text-xs opacity-80 font-normal flex-shrink-0 ml-auto mr-2" style={{ color: '#9db0d0' }}>
@@ -322,7 +324,7 @@ const Sidebar: React.FC<SidebarProps> = ({
       ) return null;
     }
 
-    const colors        = getSystemColors(system.id, system.name || '');
+    const colors        = SYSTEM_ACCENT;
     const isSelected    = selectedSystem === system.id;
     const hasCategories = !!(system.categories?.length);
     const isTopButton   = TOP_BUTTON_IDS.includes(system.id as any);
@@ -360,18 +362,6 @@ const Sidebar: React.FC<SidebarProps> = ({
             ${isSelected || isTopButton ? 'text-white' : `${defaultBg} ${defaultBorder} ${defaultHoverBg} ${defaultHoverBorder} hover:shadow-lg`}
             ${isTopButton ? 'hover:shadow-lg hover:brightness-125' : ''}`}
           style={{ ...buttonStyle, transition: 'all 0.3s ease' }}
-          onMouseEnter={e => {
-            if (!isSelected && !isTopButton) {
-              e.currentTarget.style.boxShadow   = `0 0 20px ${colors.bg}80, 0 0 40px ${colors.bg}40`;
-              e.currentTarget.style.borderColor  = colors.border;
-            }
-          }}
-          onMouseLeave={e => {
-            if (!isSelected && !isTopButton) {
-              e.currentTarget.style.boxShadow  = '';
-              e.currentTarget.style.borderColor = '';
-            }
-          }}
         >
           <button
               ref={el => { if (el) systemButtonsRef.current.set(system.id, el); else systemButtonsRef.current.delete(system.id); }}

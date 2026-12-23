@@ -96,3 +96,12 @@ export const ANIMATION_STYLES = `
  * Styles combinés pour injection dans le composant
  */
 export const SIDEBAR_INLINE_STYLES = SCROLLBAR_STYLES + ANIMATION_STYLES;
+
+/** Accent unique des lignes de la barre latérale (remplace l'ancienne palette par console). */
+export const SYSTEM_ACCENT = {
+  bg: '#3d7be0',
+  border: '#3d7be0',
+  selectedText: '#FFFFFF',
+  unselectedText: undefined as string | undefined,
+  chevronColor: '#9db0d0',
+} as const;

@@ -123,7 +123,7 @@ const CartPanel: FC<CartPanelProps> = ({
               {tr('cart.count', { n: cart.length, max: CART_MAX })}
             </span>
           </h2>
-          <button onClick={onClose}
+          <button onClick={onClose} aria-label={tr('tl.close')} title={tr('tl.close')}
             className="p-1.5 rounded-lg hover:bg-gray-800 transition"
             style={{ color: '#6b7280' }}>
             <X className="w-5 h-5" />
