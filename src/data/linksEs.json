@@ -36,15 +36,15 @@
       },
       "item-1790158974727-862145": {
         "name": "Futura interfaz + Shaders + animaciones",
-        "description": "https://hyperbat.phenix-dev.com/\nCreador de temas para RetroBat\nHablamos rápidamente de las novedades y las animaciones ;)"
+        "description": "https://batex.phenix-dev.com/\nCreador de temas para RetroBat\nHablamos rápidamente de las novedades y las animaciones ;)"
       },
       "item-1790159099117-248633": {
         "name": "Edición de imagen",
-        "description": "Esta 2.ª parte presenta las opciones de modificación de imágenes. ¡¡Como Photoshop!!\nhttps://hyperbat.phenix-dev.com/index.html"
+        "description": "Esta 2.ª parte presenta las opciones de modificación de imágenes. ¡¡Como Photoshop!!\nhttps://batex.phenix-dev.com/index.html"
       },
       "item-1790159195530-200544": {
-        "name": "Presentación de HyperBat, instalación e interfaz",
-        "description": "Vídeo de presentación de la aplicación HyperBat, instalación e interfaz\nhttps://hyperbat.phenix-dev.com/"
+        "name": "Presentación de Batex, instalación e interfaz",
+        "description": "Vídeo de presentación de la aplicación Batex, instalación e interfaz\nhttps://batex.phenix-dev.com/"
       },
       "item-1790235097768-999289": {
         "name": "Conversión del tema Turbo",
@@ -63,7 +63,7 @@
         "description": "La herramienta oficial para crear y editar tus temas HyperBat. Animaciones, shaders, rotaciones: todo se configura aquí."
       },
       "tool-002": {
-        "description": "HyperBat es un editor visual de temas para RetroBat, pensado para el tema HyperBat de Bob Morane (estilo HyperSpin). Compón, anima y exporta tus temas en unos pocos clics."
+        "description": "Batex Theme Creator es un editor visual de temas para RetroBat, pensado para el tema HyperBat de Bob Morane (estilo HyperSpin). Compón, anima y exporta tus temas en unos pocos clics."
       },
       "tool-003": {
         "name": "Hyperbat gametheme automatcher",

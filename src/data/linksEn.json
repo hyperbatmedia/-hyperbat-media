@@ -36,15 +36,15 @@
       },
       "item-1790158974727-862145": {
         "name": "Future interface + Shaders + animations",
-        "description": "https://hyperbat.phenix-dev.com/\nTheme creator for RetroBat\nA quick look at the new features and animations ;)"
+        "description": "https://batex.phenix-dev.com/\nTheme creator for RetroBat\nA quick look at the new features and animations ;)"
       },
       "item-1790159099117-248633": {
         "name": "Image editing",
-        "description": "This 2nd part covers the image editing options. Just like Photoshop!!\nhttps://hyperbat.phenix-dev.com/index.html"
+        "description": "This 2nd part covers the image editing options. Just like Photoshop!!\nhttps://batex.phenix-dev.com/index.html"
       },
       "item-1790159195530-200544": {
-        "name": "HyperBat presentation, installation and interface",
-        "description": "Presentation video of the HyperBat application, installation, and interface\nhttps://hyperbat.phenix-dev.com/"
+        "name": "Batex presentation, installation and interface",
+        "description": "Presentation video of the Batex application, installation, and interface\nhttps://batex.phenix-dev.com/"
       },
       "item-1790235097768-999289": {
         "name": "Turbo theme conversion",
@@ -63,7 +63,7 @@
         "description": "The official tool to create and edit your HyperBat themes. Animations, shaders, rotations — everything is configured here."
       },
       "tool-002": {
-        "description": "HyperBat is a visual theme editor for RetroBat, designed for Bob Morane's HyperBat theme (HyperSpin style). Compose, animate and export your themes in a few clicks."
+        "description": "Batex Theme Creator is a visual theme editor for RetroBat, designed for Bob Morane's HyperBat theme (HyperSpin style). Compose, animate and export your themes in a few clicks."
       },
       "tool-003": {
         "name": "Hyperbat gametheme automatcher",

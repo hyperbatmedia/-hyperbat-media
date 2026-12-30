@@ -100,7 +100,7 @@
           "id": "item-1790158974727-862145",
           "name": "Futur interface + Shaders + animations",
           "creator": "Phenix",
-          "description": "https://hyperbat.phenix-dev.com/\nCréateur de thème pour retrobat\nOn parle des nouveautés et des animations rapidement ;)",
+          "description": "https://batex.phenix-dev.com/\nCréateur de thème pour retrobat\nOn parle des nouveautés et des animations rapidement ;)",
           "imageUrl": "",
           "downloadUrl": "",
           "youtubeUrl": "https://www.youtube.com/watch?v=7WuCDRb5h60&list=PLs2b-mpQ5QyBYF7RnqLovmPsZgdnRhJbD&index=2",
@@ -110,7 +110,7 @@
           "id": "item-1790159099117-248633",
           "name": "Edition image",
           "creator": "Phenix",
-          "description": "Cette 2eme partie présente les options de modifications des images. Comme photoshop !!\nhttps://hyperbat.phenix-dev.com/index.html",
+          "description": "Cette 2eme partie présente les options de modifications des images. Comme photoshop !!\nhttps://batex.phenix-dev.com/index.html",
           "imageUrl": "",
           "downloadUrl": "",
           "youtubeUrl": "https://www.youtube.com/watch?v=S7Om-8p0gac&list=PLs2b-mpQ5QyBYF7RnqLovmPsZgdnRhJbD&index=3",
@@ -118,9 +118,9 @@
         },
         {
           "id": "item-1790159195530-200544",
-          "name": "Présentation hyperbat, Installation et interface",
+          "name": "Présentation Batex, Installation et interface",
           "creator": "Phenix",
-          "description": "Vidéo de présentation de l'application hyperbat, installation, et interface\nhttps://hyperbat.phenix-dev.com/",
+          "description": "Vidéo de présentation de l'application Batex, installation, et interface\nhttps://batex.phenix-dev.com/",
           "imageUrl": "",
           "downloadUrl": "",
           "youtubeUrl": "https://www.youtube.com/watch?v=lIuQhsa8ZGw&list=PLs2b-mpQ5QyBYF7RnqLovmPsZgdnRhJbD&index=4",
@@ -169,10 +169,10 @@
         },
         {
           "id": "tool-002",
-          "name": "HyperBat",
-          "description": "HyperBat est un éditeur visuel de thèmes pour RetroBat, pensé pour le thème HyperBat de Bob Morane (style HyperSpin). Composez, animez et exportez vos thèmes en quelques clics.",
+          "name": "Batex Theme Creator",
+          "description": "Batex Theme Creator est un éditeur visuel de thèmes pour RetroBat, pensé pour le thème HyperBat de Bob Morane (style HyperSpin). Composez, animez et exportez vos thèmes en quelques clics.",
           "imageUrl": "https://drive.google.com/file/d/1rrYQi-WPO7tI4J3hXi7hfreTnEuX9n0H/view?usp=drive_link",
-          "downloadUrl": "https://hyperbat.phenix-dev.com/",
+          "downloadUrl": "https://batex.phenix-dev.com/",
           "creator": "Phenix"
         },
         {
